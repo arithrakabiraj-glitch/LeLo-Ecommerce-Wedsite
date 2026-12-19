@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LeLo</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <nav class="w-full sticky top-0 z-50" id="Home">
+        <header class="w-full pt-7 pb-7 bg-[#FFFFFF] border-b border-[#E2E8F0] flex justify-around shadow-lg">
+            <div class="font-bold text-rose-600 text-2xl flex justify-center"><img src="logo.png" alt=""  width="60px">LeLo</div>
+            <div class="flex gap-15 text-[17px] pt-2 text-[18px]">
+                <a href="index.html#Home " >Home</a>
+                <a href="index.html#product">Product</a>
+                <a href="index1.html">Contact</a>
+                <a href="index2.html">Login</a>
+            </div>
+            <a href="index2.html"><button class=" hover:-translate-y-0.5  duration-200 text-[#FFFFFF] font-bold font-medium px-4 py-1 rounded-lg bg-rose-600 hover:bg-rose-770">Cart(0)</button></a>
+        </header>
+    </nav>
+    
+    <div class="mx-auto mt-24 w-85 h-100 border-2 border-[#F84890] shadow-xl shadow-xl rounded-lg flex flex-col items-center">
+        <h1 class="font-semibold text-rose-600 text-2xl flex justify-center mt-4">Welcome To LeLo</h1>
+        <!-- <p class="mt-2">Login to continue your shopping</p> -->
+        <form >
+            <div class="mt-1" >
+                <img class="mx-auto" src="logo.png" alt="" width="120px">
+            </div>
+            <div class="">
+                <label for="Email" class="text-sm font-medium text-gray-700" >Username</label>
+                <input class="mt-[2px] border-2 rounded-lg w-63 h-10 border-[#FA79AE] flex flex-col items-left pl-2 " id="Email" type="email" placeholder="Enter your email">
+            </div>
+            <div class="mt-2">
+                <label for="password" class="text-sm font-medium text-gray-700">Password</label>
+                <input class="mt-[2px] border-2 rounded-lg w-63 h-10 border-[#FA79AE] flex flex-col items-left pl-2" id="password" type="password" placeholder="Enter your password">
+            </div>
+            <div class="mt-4 flex item justify-around">
+                <label class="inline-flex items-center gap-1 cursor-pointer select-none">
+                <input type="checkbox" class="peer">
+                
+                <!-- Shown when unchecked -->
+                <span class="text-sm text-gray-700 peer-checked:hidden ">
+                    Remember me
+                </span>
+                
+                <!-- Shown when checked -->
+                <span class="hidden text-sm text-rose-500 peer-checked:inline">
+                    Remembered!
+                </span>
+                </label>
+                <a href="#" class="text-sm pl-5 font-medium text-blue-600 hover:text-blue-500 hover:underline">
+                    Forgot password?
+                </a>
+            </div >
+             <div class="flex justify-center mt-5"><button class=" hover:-translate-y-0.5  duration-200 text-[#FFFFFF] font-bold font-medium px-22 py-1 rounded-lg bg-rose-600 hover:bg-rose-770">Login Now</button></div>
+            
+
+        </form>
+
+        <!--<div class="mt-2 line">OR</div>
+        <div class="mt-[2px]">
+            <button type="button" class="border-1 rounded-lg px-2 mx-5">Google</button>
+            <button type="button" class="border-1 rounded-lg px-2 mx-5">Facebook</button>
+        </div>
+        
+        <div class="mt-2">
+            <a href="#">sign up?</a>
+        </div> --> 
+    </div>
+</body>
+
+</html>
